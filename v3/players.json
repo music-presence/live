@@ -2237,7 +2237,8 @@
           "JellyfinDesktop"
         ],
         "win_winrt": [
-          "JellyfinMediaPlayer.exe"
+          "JellyfinMediaPlayer.exe",
+          "Jellyfin Desktop.exe"
         ],
         "mac_mediaremote": [
           "tv.jellyfin.player",

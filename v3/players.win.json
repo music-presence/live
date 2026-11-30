@@ -1312,7 +1312,8 @@
       "url": "https://jellyfin.org",
       "sources": {
         "win_winrt": [
-          "JellyfinMediaPlayer.exe"
+          "JellyfinMediaPlayer.exe",
+          "Jellyfin Desktop.exe"
         ]
       },
       "attributes": {
