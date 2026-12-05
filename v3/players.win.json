@@ -3009,6 +3009,30 @@
       }
     },
     {
+      "id": "soundgrammy",
+      "name": "SoundGrammy",
+      "url": "https://github.com/rastuhacode/soundgrammy",
+      "represents": [
+        "telegram"
+      ],
+      "sources": {
+        "win_winrt": [
+          "com.soundgrammy.app"
+        ]
+      },
+      "attributes": {
+        "pure": true,
+        "service": false
+      },
+      "content": [
+        "audio",
+        "audio_music"
+      ],
+      "extra": {
+        "discord_application_id": "1545348940071837817"
+      }
+    },
+    {
       "id": "spotifast",
       "name": "Spotifast",
       "url": "https://spotifast.rocks",
@@ -6732,6 +6756,29 @@
         "type": "ico",
         "url": "https://live.musicpresence.app/v3/icons/soundcloud/tray-menu.a99d68c92a2a.ico",
         "md5": "a99d68c92a2a0f8654ebb96221ccb68b"
+      }
+    ],
+    "soundgrammy": [
+      {
+        "label": "logo-128",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/soundgrammy/logo-128.4fe1bb2df24b.png"
+      },
+      {
+        "label": "discord-large-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/soundgrammy/discord-large-image.2582666d13bf.png"
+      },
+      {
+        "label": "discord-small-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/soundgrammy/discord-small-image.eca6e9d0f0eb.png"
+      },
+      {
+        "label": "tray-menu",
+        "type": "ico",
+        "url": "https://live.musicpresence.app/v3/icons/soundgrammy/tray-menu.18c89b531d6d.ico",
+        "md5": "18c89b531d6db8f200444460626c2739"
       }
     ],
     "spotifast": [
