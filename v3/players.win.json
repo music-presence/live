@@ -488,6 +488,27 @@
       }
     },
     {
+      "id": "aurral",
+      "name": "Aurral",
+      "url": "https://aurral.org",
+      "sources": {
+        "win_winrt": [
+          "org.aurral.desktop"
+        ]
+      },
+      "attributes": {
+        "pure": true,
+        "service": false
+      },
+      "content": [
+        "audio",
+        "audio_music"
+      ],
+      "extra": {
+        "discord_application_id": "1578735812055408743"
+      }
+    },
+    {
       "id": "bandcamp",
       "name": "Bandcamp",
       "url": "https://bandcamp.com",
@@ -1985,6 +2006,54 @@
       }
     },
     {
+      "id": "neriplayer",
+      "name": "NeriPlayer",
+      "url": "https://neri.kano.kim",
+      "represents": [
+        "neriplayer-ja-placeholder",
+        "netease-cloud-music",
+        "netease-cloud-music-zh-placeholder",
+        "youtube-music"
+      ],
+      "sources": {
+        "win_winrt": [
+          "moe.ouom.neriplayer.desktop"
+        ]
+      },
+      "attributes": {
+        "pure": true,
+        "service": false
+      },
+      "content": [
+        "audio",
+        "audio_music"
+      ],
+      "extra": {
+        "discord_application_id": "1578738459571527791"
+      }
+    },
+    {
+      "id": "neriplayer-ja-placeholder",
+      "name": "\u97f3\u7406\u97f3\u7406\uff01",
+      "url": "https://neri.kano.kim",
+      "sources": {
+        "web_domain": [
+          "neriplayer.example.com"
+        ]
+      },
+      "attributes": {
+        "pure": true,
+        "service": false
+      },
+      "content": [
+        "audio",
+        "audio_music"
+      ],
+      "extra": {
+        "discord_application_id": "1578740323570683936"
+      }
+    },
+    {
       "id": "netease-cloud-music",
       "name": "NetEase Cloud Music",
       "url": "https://music.163.com",
@@ -3259,6 +3328,31 @@
       }
     },
     {
+      "id": "undertow",
+      "name": "Undertow",
+      "url": "https://github.com/youpzdev/undertow",
+      "represents": [
+        "soundcloud",
+        "yandex-music"
+      ],
+      "sources": {
+        "win_winrt": [
+          "Undertow.exe"
+        ]
+      },
+      "attributes": {
+        "pure": true,
+        "service": false
+      },
+      "content": [
+        "audio",
+        "audio_music"
+      ],
+      "extra": {
+        "discord_application_id": "1578727065140596826"
+      }
+    },
+    {
       "id": "unreleased",
       "name": "Unreleased",
       "url": "https://player.juicewrldapi.com",
@@ -4223,6 +4317,29 @@
         "type": "ico",
         "url": "https://live.musicpresence.app/v3/icons/aurora/tray-menu.b0a7020aed23.ico",
         "md5": "b0a7020aed236286f18856c5a86c1ff1"
+      }
+    ],
+    "aurral": [
+      {
+        "label": "logo-128",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/aurral/logo-128.67df5f47415c.png"
+      },
+      {
+        "label": "discord-large-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/aurral/discord-large-image.87ea350c1116.png"
+      },
+      {
+        "label": "discord-small-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/aurral/discord-small-image.e86d137f5b68.png"
+      },
+      {
+        "label": "tray-menu",
+        "type": "ico",
+        "url": "https://live.musicpresence.app/v3/icons/aurral/tray-menu.64c04ab0143c.ico",
+        "md5": "64c04ab0143ced66ec5358b2b16c5595"
       }
     ],
     "bandcamp": [
@@ -5651,6 +5768,52 @@
         "md5": "a3d2d3ea2ee20fa944228399298f65fd"
       }
     ],
+    "neriplayer": [
+      {
+        "label": "logo-128",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/neriplayer/logo-128.faad9ca17444.png"
+      },
+      {
+        "label": "discord-large-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/neriplayer/discord-large-image.b067d7ceeaea.png"
+      },
+      {
+        "label": "discord-small-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/neriplayer/discord-small-image.1c48b5d8dc78.png"
+      },
+      {
+        "label": "tray-menu",
+        "type": "ico",
+        "url": "https://live.musicpresence.app/v3/icons/neriplayer/tray-menu.7d8c87b80780.ico",
+        "md5": "7d8c87b8078039556c3fad6aad64fd40"
+      }
+    ],
+    "neriplayer-ja-placeholder": [
+      {
+        "label": "logo-128",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/neriplayer-ja-placeholder/logo-128.faad9ca17444.png"
+      },
+      {
+        "label": "discord-large-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/neriplayer-ja-placeholder/discord-large-image.b067d7ceeaea.png"
+      },
+      {
+        "label": "discord-small-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/neriplayer-ja-placeholder/discord-small-image.1c48b5d8dc78.png"
+      },
+      {
+        "label": "tray-menu",
+        "type": "ico",
+        "url": "https://live.musicpresence.app/v3/icons/neriplayer-ja-placeholder/tray-menu.7d8c87b80780.ico",
+        "md5": "7d8c87b8078039556c3fad6aad64fd40"
+      }
+    ],
     "netease-cloud-music": [
       {
         "label": "logo-128",
@@ -6868,6 +7031,29 @@
         "type": "ico",
         "url": "https://live.musicpresence.app/v3/icons/trdo/tray-menu.c6c19a101c4c.ico",
         "md5": "c6c19a101c4c8b70d9e48803e50c9df2"
+      }
+    ],
+    "undertow": [
+      {
+        "label": "logo-128",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/undertow/logo-128.59a3669d3ff6.png"
+      },
+      {
+        "label": "discord-large-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/undertow/discord-large-image.98e994092742.png"
+      },
+      {
+        "label": "discord-small-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/undertow/discord-small-image.56dede2bac5d.png"
+      },
+      {
+        "label": "tray-menu",
+        "type": "ico",
+        "url": "https://live.musicpresence.app/v3/icons/undertow/tray-menu.75de002c5da9.ico",
+        "md5": "75de002c5da98c22e0604c36baaf61c2"
       }
     ],
     "unreleased": [
