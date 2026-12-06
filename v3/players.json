@@ -6015,6 +6015,7 @@
       "url": "https://en.wikipedia.org/wiki/Windows_Media_Player",
       "sources": {
         "win_winrt": [
+          "wmplayer.exe",
           "Discord WMP.exe"
         ]
       },
