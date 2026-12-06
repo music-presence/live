@@ -4287,7 +4287,8 @@
           "y.qq.com"
         ],
         "win_winrt": [
-          "QQMusic.exe"
+          "QQMusic.exe",
+          "Tencent.QQMusic"
         ],
         "mac_mediaremote": [
           "com.tencent.QQMusicMac"

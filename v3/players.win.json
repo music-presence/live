@@ -2579,7 +2579,8 @@
           "y.qq.com"
         ],
         "win_winrt": [
-          "QQMusic.exe"
+          "QQMusic.exe",
+          "Tencent.QQMusic"
         ]
       },
       "attributes": {
