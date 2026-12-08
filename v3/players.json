@@ -75,6 +75,7 @@
           "AIMP"
         ],
         "win_winrt": [
+          "AIMP",
           "AIMP.exe",
           "AimpSmtc.exe",
           "NimiGames68.AimpSmtc"
