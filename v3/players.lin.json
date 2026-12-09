@@ -272,6 +272,31 @@
       }
     },
     {
+      "id": "astra",
+      "name": "Astra",
+      "url": "https://astramusic.dev",
+      "sources": {},
+      "attributes": {
+        "pure": true,
+        "service": false
+      },
+      "content": [
+        "audio",
+        "audio_music"
+      ],
+      "extra": {
+        "discord_application_id": "1478330755825275021"
+      },
+      "experimental": {
+        "lin_mpris_identity": [
+          {
+            "service": "chromium",
+            "identity": "astra"
+          }
+        ]
+      }
+    },
+    {
       "id": "audacious",
       "name": "Audacious",
       "url": "https://audacious-media-player.org",
@@ -3244,6 +3269,29 @@
         "type": "ico",
         "url": "https://live.musicpresence.app/v3/icons/apple-podcasts/tray-menu.ba2cbd9447fd.ico",
         "md5": "ba2cbd9447fd9a32cecb046973f814ac"
+      }
+    ],
+    "astra": [
+      {
+        "label": "logo-128",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/astra/logo-128.669ddb658414.png"
+      },
+      {
+        "label": "discord-large-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/astra/discord-large-image.29cdfdee0e6b.png"
+      },
+      {
+        "label": "discord-small-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/astra/discord-small-image.f98d8349644a.png"
+      },
+      {
+        "label": "tray-menu",
+        "type": "ico",
+        "url": "https://live.musicpresence.app/v3/icons/astra/tray-menu.c58ecab310d5.ico",
+        "md5": "c58ecab310d5808846242b992b4295e1"
       }
     ],
     "audacious": [
