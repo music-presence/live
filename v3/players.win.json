@@ -2752,6 +2752,27 @@
       }
     },
     {
+      "id": "rustmusic",
+      "name": "RustMusic",
+      "url": "https://rustmusic.dev",
+      "sources": {
+        "win_winrt": [
+          "rustmusic.exe"
+        ]
+      },
+      "attributes": {
+        "pure": true,
+        "service": false
+      },
+      "content": [
+        "audio",
+        "audio_music"
+      ],
+      "extra": {
+        "discord_application_id": "1582025934612078683"
+      }
+    },
+    {
       "id": "salt-player",
       "name": "Salt Player",
       "url": "https://moriafly.com/program/spw",
@@ -6577,6 +6598,29 @@
         "type": "ico",
         "url": "https://live.musicpresence.app/v3/icons/rune/tray-menu.6eecf4f22ca1.ico",
         "md5": "6eecf4f22ca1ea4c19214f67adc73398"
+      }
+    ],
+    "rustmusic": [
+      {
+        "label": "logo-128",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/rustmusic/logo-128.988b586980f6.png"
+      },
+      {
+        "label": "discord-large-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/rustmusic/discord-large-image.e54d336f910a.png"
+      },
+      {
+        "label": "discord-small-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/rustmusic/discord-small-image.02a7f1ca42e0.png"
+      },
+      {
+        "label": "tray-menu",
+        "type": "ico",
+        "url": "https://live.musicpresence.app/v3/icons/rustmusic/tray-menu.74773766602e.ico",
+        "md5": "74773766602ef4c5acdfdbf2a1a8762a"
       }
     ],
     "salt-player": [
