@@ -1024,6 +1024,9 @@
         ],
         "win_winrt": [
           "clementine.exe"
+        ],
+        "mac_mediaremote": [
+          "org.clementine-player.clementine"
         ]
       },
       "attributes": {
@@ -1243,6 +1246,27 @@
       ],
       "extra": {
         "discord_application_id": "1535613291890483210"
+      }
+    },
+    {
+      "id": "dkompos",
+      "name": "Dkompos",
+      "url": "https://www.dkompos.com",
+      "sources": {
+        "mac_mediaremote": [
+          "ai.dkompos.mac"
+        ]
+      },
+      "attributes": {
+        "pure": true,
+        "service": false
+      },
+      "content": [
+        "audio",
+        "audio_music"
+      ],
+      "extra": {
+        "discord_application_id": "1582694815882022982"
       }
     },
     {
@@ -4658,6 +4682,9 @@
       "sources": {
         "win_winrt": [
           "rustmusic.exe"
+        ],
+        "mac_mediaremote": [
+          "com.larevuegeek.rustmusic"
         ]
       },
       "attributes": {
@@ -5889,6 +5916,30 @@
       }
     },
     {
+      "id": "uzumaki",
+      "name": "Uzumaki",
+      "url": "https://getuzumaki.app",
+      "represents": [
+        "apple-music"
+      ],
+      "sources": {
+        "lin_mpris": [
+          "uzumaki"
+        ]
+      },
+      "attributes": {
+        "pure": true,
+        "service": false
+      },
+      "content": [
+        "audio",
+        "audio_music"
+      ],
+      "extra": {
+        "discord_application_id": "1582692877530693683"
+      }
+    },
+    {
       "id": "vacuumtube",
       "name": "VacuumTube",
       "url": "https://github.com/shy1132/VacuumTube",
@@ -6291,6 +6342,27 @@
       ],
       "extra": {
         "discord_application_id": "1379383557004329051"
+      }
+    },
+    {
+      "id": "ym-pro",
+      "name": "YM Pro",
+      "url": "https://github.com/yoneshmurugan/YMProPlayer",
+      "sources": {
+        "mac_mediaremote": [
+          "com.yonesh.ympro.mac"
+        ]
+      },
+      "attributes": {
+        "pure": true,
+        "service": false
+      },
+      "content": [
+        "audio",
+        "audio_music"
+      ],
+      "extra": {
+        "discord_application_id": "1582700433162502235"
       }
     },
     {
@@ -7562,6 +7634,29 @@
         "type": "ico",
         "url": "https://live.musicpresence.app/v3/icons/djay-pro/tray-menu.2d5bbddd0836.ico",
         "md5": "2d5bbddd08368f2b8f96cb7004f05f18"
+      }
+    ],
+    "dkompos": [
+      {
+        "label": "logo-128",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/dkompos/logo-128.ac5a7918bc1e.png"
+      },
+      {
+        "label": "discord-large-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/dkompos/discord-large-image.e65bdf45036a.png"
+      },
+      {
+        "label": "discord-small-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/dkompos/discord-small-image.d521a1b0a9bf.png"
+      },
+      {
+        "label": "tray-menu",
+        "type": "ico",
+        "url": "https://live.musicpresence.app/v3/icons/dkompos/tray-menu.d28f14db2eb6.ico",
+        "md5": "d28f14db2eb6733849a2e0f4667fd3c1"
       }
     ],
     "dopamine": [
@@ -11796,6 +11891,29 @@
         "md5": "53425ed87e9ef9994029a848d7fc3ff0"
       }
     ],
+    "uzumaki": [
+      {
+        "label": "logo-128",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/uzumaki/logo-128.4ebef251abdc.png"
+      },
+      {
+        "label": "discord-large-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/uzumaki/discord-large-image.7977352dc6fa.png"
+      },
+      {
+        "label": "discord-small-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/uzumaki/discord-small-image.b7cbfc306b8a.png"
+      },
+      {
+        "label": "tray-menu",
+        "type": "ico",
+        "url": "https://live.musicpresence.app/v3/icons/uzumaki/tray-menu.b4523553d202.ico",
+        "md5": "b4523553d202cb7ae5840215cb2ddb24"
+      }
+    ],
     "vacuumtube": [
       {
         "label": "logo-128",
@@ -12162,6 +12280,29 @@
         "type": "ico",
         "url": "https://live.musicpresence.app/v3/icons/yesplaymusic/tray-menu.e98c670d8bea.ico",
         "md5": "e98c670d8bea0816c9b38c1a16f1ec4b"
+      }
+    ],
+    "ym-pro": [
+      {
+        "label": "logo-128",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/ym-pro/logo-128.7d86755317f0.png"
+      },
+      {
+        "label": "discord-large-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/ym-pro/discord-large-image.9c81eb7dc125.png"
+      },
+      {
+        "label": "discord-small-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/ym-pro/discord-small-image.7ee8e7fc1f7d.png"
+      },
+      {
+        "label": "tray-menu",
+        "type": "ico",
+        "url": "https://live.musicpresence.app/v3/icons/ym-pro/tray-menu.120e1885ee18.ico",
+        "md5": "120e1885ee18bd5bdb3f58595f0c46fe"
       }
     ],
     "youtube": [

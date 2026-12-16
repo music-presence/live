@@ -2777,6 +2777,30 @@
       }
     },
     {
+      "id": "uzumaki",
+      "name": "Uzumaki",
+      "url": "https://getuzumaki.app",
+      "represents": [
+        "apple-music"
+      ],
+      "sources": {
+        "lin_mpris": [
+          "uzumaki"
+        ]
+      },
+      "attributes": {
+        "pure": true,
+        "service": false
+      },
+      "content": [
+        "audio",
+        "audio_music"
+      ],
+      "extra": {
+        "discord_application_id": "1582692877530693683"
+      }
+    },
+    {
       "id": "vacuumtube",
       "name": "VacuumTube",
       "url": "https://github.com/shy1132/VacuumTube",
@@ -5615,6 +5639,29 @@
         "type": "ico",
         "url": "https://live.musicpresence.app/v3/icons/unreleased/tray-menu.92c3fb6686d2.ico",
         "md5": "92c3fb6686d21b33a95e76eaa73eb902"
+      }
+    ],
+    "uzumaki": [
+      {
+        "label": "logo-128",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/uzumaki/logo-128.4ebef251abdc.png"
+      },
+      {
+        "label": "discord-large-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/uzumaki/discord-large-image.7977352dc6fa.png"
+      },
+      {
+        "label": "discord-small-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/uzumaki/discord-small-image.b7cbfc306b8a.png"
+      },
+      {
+        "label": "tray-menu",
+        "type": "ico",
+        "url": "https://live.musicpresence.app/v3/icons/uzumaki/tray-menu.b4523553d202.ico",
+        "md5": "b4523553d202cb7ae5840215cb2ddb24"
       }
     ],
     "vacuumtube": [

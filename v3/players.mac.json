@@ -509,6 +509,27 @@
       }
     },
     {
+      "id": "clementine",
+      "name": "Clementine",
+      "url": "https://www.clementine-player.org",
+      "sources": {
+        "mac_mediaremote": [
+          "org.clementine-player.clementine"
+        ]
+      },
+      "attributes": {
+        "pure": true,
+        "service": false
+      },
+      "content": [
+        "audio",
+        "audio_music"
+      ],
+      "extra": {
+        "discord_application_id": "1311739842790686740"
+      }
+    },
+    {
       "id": "cog",
       "name": "Cog",
       "url": "https://cog.losno.co",
@@ -643,6 +664,27 @@
       ],
       "extra": {
         "discord_application_id": "1535613291890483210"
+      }
+    },
+    {
+      "id": "dkompos",
+      "name": "Dkompos",
+      "url": "https://www.dkompos.com",
+      "sources": {
+        "mac_mediaremote": [
+          "ai.dkompos.mac"
+        ]
+      },
+      "attributes": {
+        "pure": true,
+        "service": false
+      },
+      "content": [
+        "audio",
+        "audio_music"
+      ],
+      "extra": {
+        "discord_application_id": "1582694815882022982"
       }
     },
     {
@@ -2020,6 +2062,27 @@
       }
     },
     {
+      "id": "rustmusic",
+      "name": "RustMusic",
+      "url": "https://rustmusic.dev",
+      "sources": {
+        "mac_mediaremote": [
+          "com.larevuegeek.rustmusic"
+        ]
+      },
+      "attributes": {
+        "pure": true,
+        "service": false
+      },
+      "content": [
+        "audio",
+        "audio_music"
+      ],
+      "extra": {
+        "discord_application_id": "1582025934612078683"
+      }
+    },
+    {
       "id": "samply",
       "name": "Samply",
       "url": "https://samply.app",
@@ -2558,6 +2621,27 @@
       }
     },
     {
+      "id": "ym-pro",
+      "name": "YM Pro",
+      "url": "https://github.com/yoneshmurugan/YMProPlayer",
+      "sources": {
+        "mac_mediaremote": [
+          "com.yonesh.ympro.mac"
+        ]
+      },
+      "attributes": {
+        "pure": true,
+        "service": false
+      },
+      "content": [
+        "audio",
+        "audio_music"
+      ],
+      "extra": {
+        "discord_application_id": "1582700433162502235"
+      }
+    },
+    {
       "id": "youtube",
       "name": "YouTube",
       "url": "https://youtube.com",
@@ -3092,6 +3176,29 @@
         "md5": "2309a6582704635f7d59dc6b513525a2"
       }
     ],
+    "clementine": [
+      {
+        "label": "logo-128",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/clementine/logo-128.16764583568e.png"
+      },
+      {
+        "label": "discord-large-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/clementine/discord-large-image.8ae68dc20cf8.png"
+      },
+      {
+        "label": "discord-small-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/clementine/discord-small-image.725f15f43291.png"
+      },
+      {
+        "label": "tray-menu",
+        "type": "ico",
+        "url": "https://live.musicpresence.app/v3/icons/clementine/tray-menu.c5a6033e746b.ico",
+        "md5": "c5a6033e746b31fda358c6c62952a21a"
+      }
+    ],
     "cog": [
       {
         "label": "logo-128",
@@ -3228,6 +3335,29 @@
         "type": "ico",
         "url": "https://live.musicpresence.app/v3/icons/djay-pro/tray-menu.2d5bbddd0836.ico",
         "md5": "2d5bbddd08368f2b8f96cb7004f05f18"
+      }
+    ],
+    "dkompos": [
+      {
+        "label": "logo-128",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/dkompos/logo-128.ac5a7918bc1e.png"
+      },
+      {
+        "label": "discord-large-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/dkompos/discord-large-image.e65bdf45036a.png"
+      },
+      {
+        "label": "discord-small-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/dkompos/discord-small-image.d521a1b0a9bf.png"
+      },
+      {
+        "label": "tray-menu",
+        "type": "ico",
+        "url": "https://live.musicpresence.app/v3/icons/dkompos/tray-menu.d28f14db2eb6.ico",
+        "md5": "d28f14db2eb6733849a2e0f4667fd3c1"
       }
     ],
     "dopamine": [
@@ -4633,6 +4763,29 @@
         "md5": "70af0ab6f3bad148fd231fbff43561e5"
       }
     ],
+    "rustmusic": [
+      {
+        "label": "logo-128",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/rustmusic/logo-128.988b586980f6.png"
+      },
+      {
+        "label": "discord-large-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/rustmusic/discord-large-image.e54d336f910a.png"
+      },
+      {
+        "label": "discord-small-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/rustmusic/discord-small-image.02a7f1ca42e0.png"
+      },
+      {
+        "label": "tray-menu",
+        "type": "ico",
+        "url": "https://live.musicpresence.app/v3/icons/rustmusic/tray-menu.74773766602e.ico",
+        "md5": "74773766602ef4c5acdfdbf2a1a8762a"
+      }
+    ],
     "samply": [
       {
         "label": "logo-128",
@@ -5183,6 +5336,29 @@
         "type": "ico",
         "url": "https://live.musicpresence.app/v3/icons/yesplaymusic/tray-menu.e98c670d8bea.ico",
         "md5": "e98c670d8bea0816c9b38c1a16f1ec4b"
+      }
+    ],
+    "ym-pro": [
+      {
+        "label": "logo-128",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/ym-pro/logo-128.7d86755317f0.png"
+      },
+      {
+        "label": "discord-large-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/ym-pro/discord-large-image.9c81eb7dc125.png"
+      },
+      {
+        "label": "discord-small-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/ym-pro/discord-small-image.7ee8e7fc1f7d.png"
+      },
+      {
+        "label": "tray-menu",
+        "type": "ico",
+        "url": "https://live.musicpresence.app/v3/icons/ym-pro/tray-menu.120e1885ee18.ico",
+        "md5": "120e1885ee18bd5bdb3f58595f0c46fe"
       }
     ],
     "youtube": [
