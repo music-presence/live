@@ -897,6 +897,29 @@
       }
     },
     {
+      "id": "energy-media-player",
+      "name": "Energy Media Player",
+      "url": "https://apps.microsoft.com/detail/9p9zh5fl1bfk",
+      "sources": {
+        "win_winrt": [
+          "6615IvanDimitrov89.EnergyPlayer_1gdjqnh0agk8c!app",
+          "6615IvanDimitrov89.EnergyPlayer_1gdjqnh0agk8c!App",
+          "6615IvanDimitrov89.EnergyPlayer_1gdjqnh0agk8c!APP"
+        ]
+      },
+      "attributes": {
+        "pure": false,
+        "service": false
+      },
+      "content": [
+        "video",
+        "audio"
+      ],
+      "extra": {
+        "discord_application_id": "1584270076528558216"
+      }
+    },
+    {
       "id": "esound",
       "name": "eSound",
       "url": "https://esound.app",
@@ -3616,7 +3639,8 @@
       "url": "https://waveflow.app",
       "sources": {
         "win_winrt": [
-          "app.waveflow"
+          "app.waveflow",
+          "waveflow.exe"
         ]
       },
       "attributes": {
@@ -4827,6 +4851,29 @@
         "type": "ico",
         "url": "https://live.musicpresence.app/v3/icons/emby/tray-menu.1b52f3fe0d54.ico",
         "md5": "1b52f3fe0d54cdd5061eec44dd29d117"
+      }
+    ],
+    "energy-media-player": [
+      {
+        "label": "logo-128",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/energy-media-player/logo-128.fc92af3c45f2.png"
+      },
+      {
+        "label": "discord-large-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/energy-media-player/discord-large-image.86156183e13d.png"
+      },
+      {
+        "label": "discord-small-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/energy-media-player/discord-small-image.7cc5bd86e916.png"
+      },
+      {
+        "label": "tray-menu",
+        "type": "ico",
+        "url": "https://live.musicpresence.app/v3/icons/energy-media-player/tray-menu.c91b20663aa5.ico",
+        "md5": "c91b20663aa5a2d3d3d3aa51686ac4c5"
       }
     ],
     "esound": [
@@ -7432,23 +7479,23 @@
       {
         "label": "logo-128",
         "type": "png",
-        "url": "https://live.musicpresence.app/v3/icons/waveflow/logo-128.ed6a425e4b28.png"
+        "url": "https://live.musicpresence.app/v3/icons/waveflow/logo-128.9f008f393846.png"
       },
       {
         "label": "discord-large-image",
         "type": "png",
-        "url": "https://live.musicpresence.app/v3/icons/waveflow/discord-large-image.48295e7fe11e.png"
+        "url": "https://live.musicpresence.app/v3/icons/waveflow/discord-large-image.28b9b20f88e1.png"
       },
       {
         "label": "discord-small-image",
         "type": "png",
-        "url": "https://live.musicpresence.app/v3/icons/waveflow/discord-small-image.81ca64282c09.png"
+        "url": "https://live.musicpresence.app/v3/icons/waveflow/discord-small-image.6a10580dc934.png"
       },
       {
         "label": "tray-menu",
         "type": "ico",
-        "url": "https://live.musicpresence.app/v3/icons/waveflow/tray-menu.9662ada465c4.ico",
-        "md5": "9662ada465c4a8c5457bad22ed8f545c"
+        "url": "https://live.musicpresence.app/v3/icons/waveflow/tray-menu.d2304edf905b.ico",
+        "md5": "d2304edf905b2fa601456011da10f777"
       }
     ],
     "webminidisc": [

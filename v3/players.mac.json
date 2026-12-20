@@ -2642,6 +2642,31 @@
       }
     },
     {
+      "id": "ymusic",
+      "name": "YMusic",
+      "url": "https://ymusic.io",
+      "represents": [
+        "youtube",
+        "youtube-music"
+      ],
+      "sources": {
+        "mac_mediaremote": [
+          "io.ymusic.desktop"
+        ]
+      },
+      "attributes": {
+        "pure": true,
+        "service": false
+      },
+      "content": [
+        "audio",
+        "audio_music"
+      ],
+      "extra": {
+        "discord_application_id": "1584252987709071502"
+      }
+    },
+    {
       "id": "youtube",
       "name": "YouTube",
       "url": "https://youtube.com",
@@ -5359,6 +5384,29 @@
         "type": "ico",
         "url": "https://live.musicpresence.app/v3/icons/ym-pro/tray-menu.120e1885ee18.ico",
         "md5": "120e1885ee18bd5bdb3f58595f0c46fe"
+      }
+    ],
+    "ymusic": [
+      {
+        "label": "logo-128",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/ymusic/logo-128.8d651e562638.png"
+      },
+      {
+        "label": "discord-large-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/ymusic/discord-large-image.8faec75f0ada.png"
+      },
+      {
+        "label": "discord-small-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/ymusic/discord-small-image.e77fc5fab4e2.png"
+      },
+      {
+        "label": "tray-menu",
+        "type": "ico",
+        "url": "https://live.musicpresence.app/v3/icons/ymusic/tray-menu.86b60e73cfd0.ico",
+        "md5": "86b60e73cfd00b37cf706ccc0d11e130"
       }
     ],
     "youtube": [
