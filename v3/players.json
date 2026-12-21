@@ -2804,7 +2804,8 @@
       "url": "https://store.steampowered.com/app/4578490/Mei_Music",
       "sources": {
         "win_winrt": [
-          "com.meimusic.desktop"
+          "com.meimusic.desktop",
+          "Mei Music.exe"
         ]
       },
       "attributes": {
@@ -4818,6 +4819,9 @@
         "apple-music"
       ],
       "sources": {
+        "lin_mpris": [
+          "scratter"
+        ],
         "win_winrt": [
           "scratter.app"
         ]
