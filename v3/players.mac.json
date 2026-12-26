@@ -1583,6 +1583,30 @@
       }
     },
     {
+      "id": "nimbus",
+      "name": "Nimbus",
+      "url": "https://github.com/Dearonski/Nimbus",
+      "represents": [
+        "soundcloud"
+      ],
+      "sources": {
+        "mac_mediaremote": [
+          "io.github.dearonski.Nimbus"
+        ]
+      },
+      "attributes": {
+        "pure": true,
+        "service": false
+      },
+      "content": [
+        "audio",
+        "audio_music"
+      ],
+      "extra": {
+        "discord_application_id": "1586336321981644911"
+      }
+    },
+    {
       "id": "nuage",
       "name": "Nuage",
       "url": "https://github.com/lbrndnr/nuage-macos",
@@ -4366,6 +4390,29 @@
         "type": "ico",
         "url": "https://live.musicpresence.app/v3/icons/neutron-music-player-placeholder/tray-menu.a2c557a32dce.ico",
         "md5": "a2c557a32dcef9054784559cbdecc1fa"
+      }
+    ],
+    "nimbus": [
+      {
+        "label": "logo-128",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/nimbus/logo-128.5414f45a8a58.png"
+      },
+      {
+        "label": "discord-large-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/nimbus/discord-large-image.703a12383a99.png"
+      },
+      {
+        "label": "discord-small-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/nimbus/discord-small-image.a2490557fd9b.png"
+      },
+      {
+        "label": "tray-menu",
+        "type": "ico",
+        "url": "https://live.musicpresence.app/v3/icons/nimbus/tray-menu.dcfba1d7b7d2.ico",
+        "md5": "dcfba1d7b7d2ef19d400cd5be805e305"
       }
     ],
     "nuage": [

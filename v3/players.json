@@ -550,6 +550,30 @@
       }
     },
     {
+      "id": "arlet",
+      "name": "Arlet",
+      "url": "https://rosie.run/arlet",
+      "represents": [
+        "apple-music"
+      ],
+      "sources": {
+        "win_winrt": [
+          "arlet.exe"
+        ]
+      },
+      "attributes": {
+        "pure": true,
+        "service": false
+      },
+      "content": [
+        "audio",
+        "audio_music"
+      ],
+      "extra": {
+        "discord_application_id": "1586335299515187400"
+      }
+    },
+    {
       "id": "astra",
       "name": "Astra",
       "url": "https://astramusic.dev",
@@ -3649,6 +3673,30 @@
       ],
       "extra": {
         "discord_application_id": "1282830052949491795"
+      }
+    },
+    {
+      "id": "nimbus",
+      "name": "Nimbus",
+      "url": "https://github.com/Dearonski/Nimbus",
+      "represents": [
+        "soundcloud"
+      ],
+      "sources": {
+        "mac_mediaremote": [
+          "io.github.dearonski.Nimbus"
+        ]
+      },
+      "attributes": {
+        "pure": true,
+        "service": false
+      },
+      "content": [
+        "audio",
+        "audio_music"
+      ],
+      "extra": {
+        "discord_application_id": "1586336321981644911"
       }
     },
     {
@@ -7171,6 +7219,29 @@
         "md5": "0d6cf386da202abd48a740cdc69dd094"
       }
     ],
+    "arlet": [
+      {
+        "label": "logo-128",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/arlet/logo-128.eb83927208ac.png"
+      },
+      {
+        "label": "discord-large-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/arlet/discord-large-image.6cb8e59d3257.png"
+      },
+      {
+        "label": "discord-small-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/arlet/discord-small-image.6654df4689c1.png"
+      },
+      {
+        "label": "tray-menu",
+        "type": "ico",
+        "url": "https://live.musicpresence.app/v3/icons/arlet/tray-menu.6f23f1c20495.ico",
+        "md5": "6f23f1c2049569f226ccdf9b7766de40"
+      }
+    ],
     "astra": [
       {
         "label": "logo-128",
@@ -9975,6 +10046,29 @@
         "type": "ico",
         "url": "https://live.musicpresence.app/v3/icons/next-player/tray-menu.a8ebb887708f.ico",
         "md5": "a8ebb887708fd7f25ef9cbed86b7a5c0"
+      }
+    ],
+    "nimbus": [
+      {
+        "label": "logo-128",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/nimbus/logo-128.5414f45a8a58.png"
+      },
+      {
+        "label": "discord-large-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/nimbus/discord-large-image.703a12383a99.png"
+      },
+      {
+        "label": "discord-small-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/nimbus/discord-small-image.a2490557fd9b.png"
+      },
+      {
+        "label": "tray-menu",
+        "type": "ico",
+        "url": "https://live.musicpresence.app/v3/icons/nimbus/tray-menu.dcfba1d7b7d2.ico",
+        "md5": "dcfba1d7b7d2ef19d400cd5be805e305"
       }
     ],
     "noclune": [
