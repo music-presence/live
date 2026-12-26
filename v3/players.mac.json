@@ -646,6 +646,27 @@
       }
     },
     {
+      "id": "disneyplus",
+      "name": "Disney+",
+      "url": "https://www.disneyplus.com",
+      "sources": {
+        "web_domain": [
+          "disneyplus.com"
+        ]
+      },
+      "attributes": {
+        "pure": false,
+        "service": true
+      },
+      "content": [
+        "video",
+        "audio"
+      ],
+      "extra": {
+        "discord_application_id": "1586331811288588309"
+      }
+    },
+    {
       "id": "djay-pro",
       "name": "djay Pro",
       "url": "https://www.algoriddim.com",
@@ -3379,6 +3400,29 @@
         "type": "ico",
         "url": "https://live.musicpresence.app/v3/icons/discrete/tray-menu.02d6820559ef.ico",
         "md5": "02d6820559ef464ccb4eab8dc5e2d199"
+      }
+    ],
+    "disneyplus": [
+      {
+        "label": "logo-128",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/disneyplus/logo-128.9e2fc7842ea3.png"
+      },
+      {
+        "label": "discord-large-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/disneyplus/discord-large-image.315c149ffbf9.png"
+      },
+      {
+        "label": "discord-small-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/disneyplus/discord-small-image.d9a8bdff1b02.png"
+      },
+      {
+        "label": "tray-menu",
+        "type": "ico",
+        "url": "https://live.musicpresence.app/v3/icons/disneyplus/tray-menu.5e6bef01a8af.ico",
+        "md5": "5e6bef01a8af47809f7df588d0391a23"
       }
     ],
     "djay-pro": [
