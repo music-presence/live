@@ -590,6 +590,30 @@
       }
     },
     {
+      "id": "arlet",
+      "name": "Arlet",
+      "url": "https://rosie.run/arlet",
+      "represents": [
+        "apple-music"
+      ],
+      "sources": {
+        "win_smtc": [
+          "arlet.exe"
+        ]
+      },
+      "attributes": {
+        "pure": true,
+        "service": false
+      },
+      "content": [
+        "audio",
+        "audio_music"
+      ],
+      "extra": {
+        "discord_application_id": "1586335299515187400"
+      }
+    },
+    {
       "id": "astra",
       "name": "Astra",
       "url": "https://astramusic.dev",
@@ -1257,6 +1281,32 @@
       ],
       "extra": {
         "discord_application_id": "1422604715396431892"
+      }
+    },
+    {
+      "id": "disneyplus",
+      "name": "Disney+",
+      "url": "https://www.disneyplus.com",
+      "sources": {
+        "win_smtc": [
+          "Disney.37853FC22B2CE_6rarf9sa4v8jt!app",
+          "Disney.37853FC22B2CE_6rarf9sa4v8jt!App",
+          "Disney.37853FC22B2CE_6rarf9sa4v8jt!APP"
+        ],
+        "web_domain": [
+          "disneyplus.com"
+        ]
+      },
+      "attributes": {
+        "pure": false,
+        "service": true
+      },
+      "content": [
+        "video",
+        "audio"
+      ],
+      "extra": {
+        "discord_application_id": "1586331811288588309"
       }
     },
     {
@@ -2649,7 +2699,8 @@
       "sources": {
         "win_smtc": [
           "com.limusic.desktop",
-          "limusic-app.exe"
+          "limusic-app.exe",
+          "limusic-native.exe"
         ]
       },
       "attributes": {
@@ -3645,6 +3696,30 @@
       ],
       "extra": {
         "discord_application_id": "1282830052949491795"
+      }
+    },
+    {
+      "id": "nimbus",
+      "name": "Nimbus",
+      "url": "https://github.com/Dearonski/Nimbus",
+      "represents": [
+        "soundcloud"
+      ],
+      "sources": {
+        "mac_bundle": [
+          "io.github.dearonski.Nimbus"
+        ]
+      },
+      "attributes": {
+        "pure": true,
+        "service": false
+      },
+      "content": [
+        "audio",
+        "audio_music"
+      ],
+      "extra": {
+        "discord_application_id": "1586336321981644911"
       }
     },
     {
@@ -5557,7 +5632,7 @@
     {
       "id": "spotube",
       "name": "Spotube",
-      "url": "https://spotube.krtirtho.dev",
+      "url": "https://spotube.org",
       "represents": [
         "spotify"
       ],
@@ -7200,6 +7275,29 @@
         "md5": "0d6cf386da202abd48a740cdc69dd094"
       }
     ],
+    "arlet": [
+      {
+        "label": "logo-128",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v4/icons/arlet/logo-128.eb83927208ac.png"
+      },
+      {
+        "label": "discord-large-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v4/icons/arlet/discord-large-image.6cb8e59d3257.png"
+      },
+      {
+        "label": "discord-small-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v4/icons/arlet/discord-small-image.6654df4689c1.png"
+      },
+      {
+        "label": "tray-menu",
+        "type": "ico",
+        "url": "https://live.musicpresence.app/v4/icons/arlet/tray-menu.6f23f1c20495.ico",
+        "md5": "6f23f1c2049569f226ccdf9b7766de40"
+      }
+    ],
     "astra": [
       {
         "label": "logo-128",
@@ -7796,6 +7894,29 @@
         "type": "ico",
         "url": "https://live.musicpresence.app/v4/icons/discrete/tray-menu.02d6820559ef.ico",
         "md5": "02d6820559ef464ccb4eab8dc5e2d199"
+      }
+    ],
+    "disneyplus": [
+      {
+        "label": "logo-128",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v4/icons/disneyplus/logo-128.9e2fc7842ea3.png"
+      },
+      {
+        "label": "discord-large-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v4/icons/disneyplus/discord-large-image.315c149ffbf9.png"
+      },
+      {
+        "label": "discord-small-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v4/icons/disneyplus/discord-small-image.d9a8bdff1b02.png"
+      },
+      {
+        "label": "tray-menu",
+        "type": "ico",
+        "url": "https://live.musicpresence.app/v4/icons/disneyplus/tray-menu.5e6bef01a8af.ico",
+        "md5": "5e6bef01a8af47809f7df588d0391a23"
       }
     ],
     "djay-pro": [
@@ -9981,6 +10102,29 @@
         "type": "ico",
         "url": "https://live.musicpresence.app/v4/icons/next-player/tray-menu.a8ebb887708f.ico",
         "md5": "a8ebb887708fd7f25ef9cbed86b7a5c0"
+      }
+    ],
+    "nimbus": [
+      {
+        "label": "logo-128",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v4/icons/nimbus/logo-128.5414f45a8a58.png"
+      },
+      {
+        "label": "discord-large-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v4/icons/nimbus/discord-large-image.703a12383a99.png"
+      },
+      {
+        "label": "discord-small-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v4/icons/nimbus/discord-small-image.a2490557fd9b.png"
+      },
+      {
+        "label": "tray-menu",
+        "type": "ico",
+        "url": "https://live.musicpresence.app/v4/icons/nimbus/tray-menu.dcfba1d7b7d2.ico",
+        "md5": "dcfba1d7b7d2ef19d400cd5be805e305"
       }
     ],
     "noclune": [

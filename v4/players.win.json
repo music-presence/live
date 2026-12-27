@@ -426,6 +426,30 @@
       }
     },
     {
+      "id": "arlet",
+      "name": "Arlet",
+      "url": "https://rosie.run/arlet",
+      "represents": [
+        "apple-music"
+      ],
+      "sources": {
+        "win_smtc": [
+          "arlet.exe"
+        ]
+      },
+      "attributes": {
+        "pure": true,
+        "service": false
+      },
+      "content": [
+        "audio",
+        "audio_music"
+      ],
+      "extra": {
+        "discord_application_id": "1586335299515187400"
+      }
+    },
+    {
       "id": "astra",
       "name": "Astra",
       "url": "https://astramusic.dev",
@@ -805,6 +829,32 @@
       "extra": {
         "discord_application_id": "1247654082215284847",
         "fluxer_emoji_id": "1549773531020005376"
+      }
+    },
+    {
+      "id": "disneyplus",
+      "name": "Disney+",
+      "url": "https://www.disneyplus.com",
+      "sources": {
+        "win_smtc": [
+          "Disney.37853FC22B2CE_6rarf9sa4v8jt!app",
+          "Disney.37853FC22B2CE_6rarf9sa4v8jt!App",
+          "Disney.37853FC22B2CE_6rarf9sa4v8jt!APP"
+        ],
+        "web_domain": [
+          "disneyplus.com"
+        ]
+      },
+      "attributes": {
+        "pure": false,
+        "service": true
+      },
+      "content": [
+        "video",
+        "audio"
+      ],
+      "extra": {
+        "discord_application_id": "1586331811288588309"
       }
     },
     {
@@ -1571,7 +1621,8 @@
       "sources": {
         "win_smtc": [
           "com.limusic.desktop",
-          "limusic-app.exe"
+          "limusic-app.exe",
+          "limusic-native.exe"
         ]
       },
       "attributes": {
@@ -3373,7 +3424,7 @@
     {
       "id": "spotube",
       "name": "Spotube",
-      "url": "https://spotube.krtirtho.dev",
+      "url": "https://spotube.org",
       "represents": [
         "spotify"
       ],
@@ -4511,6 +4562,29 @@
         "md5": "ba2cbd9447fd9a32cecb046973f814ac"
       }
     ],
+    "arlet": [
+      {
+        "label": "logo-128",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v4/icons/arlet/logo-128.eb83927208ac.png"
+      },
+      {
+        "label": "discord-large-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v4/icons/arlet/discord-large-image.6cb8e59d3257.png"
+      },
+      {
+        "label": "discord-small-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v4/icons/arlet/discord-small-image.6654df4689c1.png"
+      },
+      {
+        "label": "tray-menu",
+        "type": "ico",
+        "url": "https://live.musicpresence.app/v4/icons/arlet/tray-menu.6f23f1c20495.ico",
+        "md5": "6f23f1c2049569f226ccdf9b7766de40"
+      }
+    ],
     "astra": [
       {
         "label": "logo-128",
@@ -4877,6 +4951,29 @@
         "type": "ico",
         "url": "https://live.musicpresence.app/v4/icons/deezer/tray-menu.aa7d982aa6e1.ico",
         "md5": "aa7d982aa6e165cb429246f5b5a7729e"
+      }
+    ],
+    "disneyplus": [
+      {
+        "label": "logo-128",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v4/icons/disneyplus/logo-128.9e2fc7842ea3.png"
+      },
+      {
+        "label": "discord-large-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v4/icons/disneyplus/discord-large-image.315c149ffbf9.png"
+      },
+      {
+        "label": "discord-small-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v4/icons/disneyplus/discord-small-image.d9a8bdff1b02.png"
+      },
+      {
+        "label": "tray-menu",
+        "type": "ico",
+        "url": "https://live.musicpresence.app/v4/icons/disneyplus/tray-menu.5e6bef01a8af.ico",
+        "md5": "5e6bef01a8af47809f7df588d0391a23"
       }
     ],
     "dopamine": [

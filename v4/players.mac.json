@@ -658,6 +658,27 @@
       }
     },
     {
+      "id": "disneyplus",
+      "name": "Disney+",
+      "url": "https://www.disneyplus.com",
+      "sources": {
+        "web_domain": [
+          "disneyplus.com"
+        ]
+      },
+      "attributes": {
+        "pure": false,
+        "service": true
+      },
+      "content": [
+        "video",
+        "audio"
+      ],
+      "extra": {
+        "discord_application_id": "1586331811288588309"
+      }
+    },
+    {
       "id": "djay-pro",
       "name": "djay Pro",
       "url": "https://www.algoriddim.com",
@@ -1571,6 +1592,30 @@
       ],
       "extra": {
         "discord_application_id": "1431935967454826496"
+      }
+    },
+    {
+      "id": "nimbus",
+      "name": "Nimbus",
+      "url": "https://github.com/Dearonski/Nimbus",
+      "represents": [
+        "soundcloud"
+      ],
+      "sources": {
+        "mac_bundle": [
+          "io.github.dearonski.Nimbus"
+        ]
+      },
+      "attributes": {
+        "pure": true,
+        "service": false
+      },
+      "content": [
+        "audio",
+        "audio_music"
+      ],
+      "extra": {
+        "discord_application_id": "1586336321981644911"
       }
     },
     {
@@ -3407,6 +3452,29 @@
         "md5": "02d6820559ef464ccb4eab8dc5e2d199"
       }
     ],
+    "disneyplus": [
+      {
+        "label": "logo-128",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v4/icons/disneyplus/logo-128.9e2fc7842ea3.png"
+      },
+      {
+        "label": "discord-large-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v4/icons/disneyplus/discord-large-image.315c149ffbf9.png"
+      },
+      {
+        "label": "discord-small-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v4/icons/disneyplus/discord-small-image.d9a8bdff1b02.png"
+      },
+      {
+        "label": "tray-menu",
+        "type": "ico",
+        "url": "https://live.musicpresence.app/v4/icons/disneyplus/tray-menu.5e6bef01a8af.ico",
+        "md5": "5e6bef01a8af47809f7df588d0391a23"
+      }
+    ],
     "djay-pro": [
       {
         "label": "logo-128",
@@ -4348,6 +4416,29 @@
         "type": "ico",
         "url": "https://live.musicpresence.app/v4/icons/neutron-music-player-placeholder/tray-menu.a2c557a32dce.ico",
         "md5": "a2c557a32dcef9054784559cbdecc1fa"
+      }
+    ],
+    "nimbus": [
+      {
+        "label": "logo-128",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v4/icons/nimbus/logo-128.5414f45a8a58.png"
+      },
+      {
+        "label": "discord-large-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v4/icons/nimbus/discord-large-image.703a12383a99.png"
+      },
+      {
+        "label": "discord-small-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v4/icons/nimbus/discord-small-image.a2490557fd9b.png"
+      },
+      {
+        "label": "tray-menu",
+        "type": "ico",
+        "url": "https://live.musicpresence.app/v4/icons/nimbus/tray-menu.dcfba1d7b7d2.ico",
+        "md5": "dcfba1d7b7d2ef19d400cd5be805e305"
       }
     ],
     "nuage": [
