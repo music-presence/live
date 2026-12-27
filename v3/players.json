@@ -2670,7 +2670,8 @@
       "sources": {
         "win_winrt": [
           "com.limusic.desktop",
-          "limusic-app.exe"
+          "limusic-app.exe",
+          "limusic-native.exe"
         ]
       },
       "attributes": {
