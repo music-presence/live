@@ -389,6 +389,34 @@
       }
     },
     {
+      "id": "bitchord",
+      "name": "BitChord",
+      "url": "https://github.com/jackychan4891/BitChord-PC-Continued",
+      "represents": [
+        "youtube-music"
+      ],
+      "sources": {},
+      "attributes": {
+        "pure": true,
+        "service": false
+      },
+      "content": [
+        "audio",
+        "audio_music"
+      ],
+      "extra": {
+        "discord_application_id": "1571189838558920804"
+      },
+      "experimental": {
+        "lin_mpris_identity": [
+          {
+            "service": "chromium",
+            "identity": "@bitchord/desktop"
+          }
+        ]
+      }
+    },
+    {
       "id": "chillhop",
       "name": "Chillhop",
       "url": "https://chillhop.com",
@@ -3523,6 +3551,29 @@
         "type": "ico",
         "url": "https://live.musicpresence.app/v3/icons/banshee/tray-menu.1181b829e548.ico",
         "md5": "1181b829e548b4972a56c83554f813b7"
+      }
+    ],
+    "bitchord": [
+      {
+        "label": "logo-128",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/bitchord/logo-128.09eb1261f65b.png"
+      },
+      {
+        "label": "discord-large-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/bitchord/discord-large-image.ff2f9fe13b34.png"
+      },
+      {
+        "label": "discord-small-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/bitchord/discord-small-image.4aca44907a3d.png"
+      },
+      {
+        "label": "tray-menu",
+        "type": "ico",
+        "url": "https://live.musicpresence.app/v3/icons/bitchord/tray-menu.3c5a05bcfc95.ico",
+        "md5": "3c5a05bcfc950dcd5f9c0791645dac12"
       }
     ],
     "chillhop": [

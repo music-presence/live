@@ -887,6 +887,14 @@
       ],
       "extra": {
         "discord_application_id": "1571189838558920804"
+      },
+      "experimental": {
+        "lin_mpris_identity": [
+          {
+            "service": "chromium",
+            "identity": "@bitchord/desktop"
+          }
+        ]
       }
     },
     {
