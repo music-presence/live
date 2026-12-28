@@ -1828,6 +1828,7 @@
       ],
       "sources": {
         "lin_mpris": [
+          "com.plexamp.Plexamp",
           "Plexamp",
           "plexamp"
         ]

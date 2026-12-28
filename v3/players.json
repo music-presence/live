@@ -4111,6 +4111,7 @@
       ],
       "sources": {
         "lin_mpris": [
+          "com.plexamp.Plexamp",
           "Plexamp",
           "plexamp"
         ],
@@ -5134,6 +5135,9 @@
       "sources": {
         "win_winrt": [
           "slidal.exe"
+        ],
+        "mac_mediaremote": [
+          "io.github.szaaamerik.slidal"
         ]
       },
       "attributes": {
