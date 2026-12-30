@@ -5141,6 +5141,9 @@
         "tidal"
       ],
       "sources": {
+        "lin_mpris": [
+          "io.github.szaaamerik.slidal"
+        ],
         "win_winrt": [
           "slidal.exe"
         ],
