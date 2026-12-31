@@ -362,6 +362,30 @@
       }
     },
     {
+      "id": "apple-music-rust",
+      "name": "Apple Music Rust",
+      "url": "https://github.com/cheditx/apple-music-rust",
+      "represents": [
+        "apple-music"
+      ],
+      "sources": {
+        "win_winrt": [
+          "apple-music-rust-windows-x64.exe"
+        ]
+      },
+      "attributes": {
+        "pure": true,
+        "service": false
+      },
+      "content": [
+        "audio",
+        "audio_music"
+      ],
+      "extra": {
+        "discord_application_id": "1588202651688898570"
+      }
+    },
+    {
       "id": "apple-podcasts",
       "name": "Apple Podcasts",
       "url": "https://podcasts.apple.com",
@@ -391,6 +415,7 @@
       ],
       "sources": {
         "win_winrt": [
+          "run.rosie.arlet",
           "arlet.exe"
         ]
       },
@@ -2378,6 +2403,30 @@
       ],
       "extra": {
         "discord_application_id": "1481321867473059961"
+      }
+    },
+    {
+      "id": "overglow",
+      "name": "Overglow",
+      "url": "https://overglow.fun",
+      "represents": [
+        "spotify"
+      ],
+      "sources": {
+        "win_winrt": [
+          "Overglow.exe"
+        ]
+      },
+      "attributes": {
+        "pure": true,
+        "service": false
+      },
+      "content": [
+        "audio",
+        "audio_music"
+      ],
+      "extra": {
+        "discord_application_id": "1588204232815808543"
       }
     },
     {
@@ -4447,6 +4496,29 @@
         "md5": "16e633fd9fe4b8c5cdd2dc243098cc8d"
       }
     ],
+    "apple-music-rust": [
+      {
+        "label": "logo-128",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/apple-music-rust/logo-128.e35d75ffd337.png"
+      },
+      {
+        "label": "discord-large-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/apple-music-rust/discord-large-image.d23662b1b22c.png"
+      },
+      {
+        "label": "discord-small-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/apple-music-rust/discord-small-image.9af37cdfe0ce.png"
+      },
+      {
+        "label": "tray-menu",
+        "type": "ico",
+        "url": "https://live.musicpresence.app/v3/icons/apple-music-rust/tray-menu.a5a39d000abf.ico",
+        "md5": "a5a39d000abf29d2f71c67995e4e48aa"
+      }
+    ],
     "apple-podcasts": [
       {
         "label": "logo-128",
@@ -6400,6 +6472,29 @@
         "type": "ico",
         "url": "https://live.musicpresence.app/v3/icons/optimus-player-placeholder/tray-menu.523b53d4239b.ico",
         "md5": "523b53d4239baa6c1a2af98c3ce80a5d"
+      }
+    ],
+    "overglow": [
+      {
+        "label": "logo-128",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/overglow/logo-128.a178861796c0.png"
+      },
+      {
+        "label": "discord-large-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/overglow/discord-large-image.2bfa79268730.png"
+      },
+      {
+        "label": "discord-small-image",
+        "type": "png",
+        "url": "https://live.musicpresence.app/v3/icons/overglow/discord-small-image.21daa5eb7ff9.png"
+      },
+      {
+        "label": "tray-menu",
+        "type": "ico",
+        "url": "https://live.musicpresence.app/v3/icons/overglow/tray-menu.2490c270216c.ico",
+        "md5": "2490c270216c103e092a079e39f18b87"
       }
     ],
     "pandora": [
